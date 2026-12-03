@@ -1,6 +1,6 @@
 # Ofertas de trabajo remoto
 
-_Actualizado: 2026-12-02 02:17 UTC_
+_Actualizado: 2026-12-03 07:09 UTC_
 
 ## En proceso
 
@@ -13,4 +13,4 @@ _Sin ofertas nuevas por encima del umbral._
 
 
 ---
-Embudo: 2509 vistas · 2416 filtradas · 0 puntuadas · 93 pendientes · 0 cerradas (rechazadas/descartadas).
+Embudo: 2626 vistas · 2530 filtradas · 0 puntuadas · 96 pendientes · 0 cerradas (rechazadas/descartadas).
